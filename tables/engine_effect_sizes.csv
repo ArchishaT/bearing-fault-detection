@@ -1,0 +1,5 @@
+comparison,median_change_percent,lower_quartile,upper_quartile,smallest,largest,matched_pairs,note
+"temperature: 45 C against -10 C (healthy, 21-22 May)",6.959,-0.7217,13.34,-21.15,544.8,9,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+"temperature: 45 C against -10 C (healthy, 27 May)",3.707,-0.01976,17.96,-63.17,537.6,8,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+"day: 27 May against 21-22 May (healthy, same temperature)",29.82,21.49,39.38,-79.65,710.5,43,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+fault: faulty 26-27 May against healthy 27 May (same temperature),-1.939,-11.85,13.46,-72.21,567.9,43,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"

@@ -1,0 +1,12 @@
+file,state,rpm,humidity,temp,day,reason,note
+4th at 30c 2022Jun05-2302-0007.rtf,faulty,1000,0,30,2022-06-05,shaker not at full level,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+4th Auto engine at 0C 2022May23-2327-0003.rtf,faulty,2000,50,0,2022-05-23,exact copy,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+8th Auto engine at +15C 2022May23-2335-0003.rtf,faulty,2000,50,15,2022-05-23,exact copy,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+1st at-10 c 2022May21-0116-0001.docx,healthy,1000,0,-10,2022-05-21,shaker not at full level,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+3rd at 15c 2022May27-0418-0002.rtf,healthy,1000,100,15,2022-05-27,shaker not at full level,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+7 at 10 c 2022May21-0553-0005.docx,healthy,1000,100,15,2022-05-21,file name and folder give different temperatures,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+9 at 20 c 2022May21-0559-0005.docx,healthy,1000,100,15,2022-05-21,file name and folder give different temperatures,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+5th at 45c 2022May27-0338-0045 .rtf,healthy,1000,50,45,2022-05-27,exact copy,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+6th Auto engine at 0C 2022May21-2121-0003.rtf,healthy,1500,0,0,2022-05-21,shaker not at full level,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+9th Auto engine at 20C 2022May21-2131-0006.rtf,healthy,1500,0,15,2022-05-21,file name and folder give different temperatures,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
+2nd Auto engine at -10C 2022May22-0326-0004.rtf,healthy,2000,0,-10,2022-05-22,exact copy,"SUBSTITUTE DATA: car engine journal bearings, summary RMS values only (no raw signals), not AUV thrusters"
